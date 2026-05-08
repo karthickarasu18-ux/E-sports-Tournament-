@@ -1,0 +1,66 @@
+body {
+  background: #f4f6f9;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.auth-page {
+  min-height: calc(100vh - 56px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 450px;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.auth-box h2 {
+  font-weight: 700;
+}
+
+.card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.tournament-card {
+  min-height: 300px;
+  border-radius: 14px;
+}
+
+.stat-card {
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.table {
+  background: white;
+}
+
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+button {
+  border-radius: 8px !important;
+}
+
+input,
+select {
+  border-radius: 8px !important;
+}
